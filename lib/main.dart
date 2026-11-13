@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'Login_page.dart';
 
 void main() {
   runApp(const MyApp());
@@ -17,7 +18,7 @@ class MyApp extends StatelessWidget {
         colorScheme: ColorScheme.fromSeed(seedColor: const Color(0xFF1565C0)),
         useMaterial3: true,
       ),
-      home: const ProfileScreen(),
+      home: const LoginPage(),
     );
   }
 }
